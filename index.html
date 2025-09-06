@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小棉花｜官方網站</title>
+  <meta name="description" content="小棉花官方網站－品牌介紹、服務特色、最新公告與聯絡方式。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="container">
+    <nav class="nav">
+      <div class="brand">小棉花</div>
+      <button class="menu-btn" aria-label="開啟選單" onclick="toggleMenu()">☰</button>
+      <ul id="menu" class="menu">
+        <li><a href="#about">關於我們</a></li>
+        <li><a href="#features">特色亮點</a></li>
+        <li><a href="#news">最新公告</a></li>
+        <li><a href="#contact">聯絡我們</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <h1>品質先、細節到位</h1>
+      <p>低調經營、重視回訪體驗。本站為品牌簡介頁，內容不涉敏感字詞，方便投放一般社群／論壇。</p>
+      <div class="cta-group">
+        <a class="btn primary" href="#contact">立即聯絡</a>
+        <a class="btn ghost" href="#features">看看特色</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section container">
+    <h2>關於我們</h2>
+    <p>小棉花專注「預約前溝通清楚、過程中服務細節、事後回訪關心」三件事。以真實口碑與一致品牌體驗，建立長期信任。</p>
+  </section>
+
+  <section id="features" class="section container grid-3">
+    <div class="card">
+      <h3>嚴選資訊</h3>
+      <p>基本資料格式一致、照片/文字一致性控管，避免誤差與誤導。</p>
+    </div>
+    <div class="card">
+      <h3>隱私保護</h3>
+      <p>對外頁面採低調描述，聯絡方式與細節僅於私訊提供。</p>
+    </div>
+    <div class="card">
+      <h3>回訪制度</h3>
+      <p>事後回饋收集，真實客評內部化，持續優化服務品質。</p>
+    </div>
+  </section>
+
+  <section id="news" class="section container">
+    <h2>最新公告</h2>
+    <ul class="news-list">
+      <li><time datetime="2025-09-06">2025/09/06</time> 網站初版上線，持續更新中。</li>
+      <li><time datetime="2025-09-05">2025/09/05</time> 品牌視覺微調，新增深色模式。</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="section container">
+    <h2>聯絡我們</h2>
+    <p>以下為通用範例連結，請依實際情況替換：</p>
+    <div class="contact-cards">
+      <a class="contact" href="#" target="_blank" rel="noopener">Telegram：<strong>@chang2626</strong></a>
+      <a class="contact" href="#" target="_blank" rel="noopener">Gleezy：<strong>xiao2305</strong></a>
+      <a class="contact" href="mailto:contact@example.com">Email：<strong>contact@example.com</strong></a>
+    </div>
+    <p class="note">＊公開頁面請避免敏感詞；詳細資訊以私訊說明。</p>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <small>© <span id="year"></span> 小棉花｜All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
